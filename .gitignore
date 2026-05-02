@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+/dist
+
+# Environment variables
+.env
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Project-specific temp files
+check_models.js
